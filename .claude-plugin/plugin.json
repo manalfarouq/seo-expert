@@ -1,0 +1,16 @@
+{
+  "name": "seo-expert",
+  "version": "0.1.0",
+  "description": "Evidence-based, read-only SEO audits for Claude Code, run on explicit command. Guidance and reports in French.",
+  "author": {
+    "name": "Manal Farouqi"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/manalfarouq/seo-expert",
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "search-console",
+    "agent-skills"
+  ]
+}

@@ -1,0 +1,26 @@
+name: Validate SEO skill
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Offline checks
+        run: |
+          python3 -m venv "$RUNNER_TEMP/seo-tests"
+          "$RUNNER_TEMP/seo-tests/bin/python" -m pip install -r tests/requirements.txt
+          "$RUNNER_TEMP/seo-tests/bin/python" -m unittest discover -s tests -v
+      - name: Plugin validation and discovery
+        run: |
+          npm install --global --prefix "$RUNNER_TEMP/cc" @anthropic-ai/claude-code@2.1.336
+          export PATH="$RUNNER_TEMP/cc/bin:$PATH"
+          claude plugin validate .claude-plugin/plugin.json --strict
+          claude plugin validate . --strict
+          python3 tests/discover_claude.py

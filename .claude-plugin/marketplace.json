@@ -1,0 +1,14 @@
+{
+  "name": "seo-expert-skill",
+  "description": "SEO Expert plugin marketplace",
+  "owner": {
+    "name": "Manal Farouqi"
+  },
+  "plugins": [
+    {
+      "name": "seo-expert",
+      "source": "./",
+      "description": "Evidence-based, read-only SEO audits for Claude Code, run on explicit command. Guidance and reports in French."
+    }
+  ]
+}
