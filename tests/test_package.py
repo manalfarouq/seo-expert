@@ -16,7 +16,8 @@ AGENTS_DIR = ROOT / "agents"  # optional and private: ignored by git
 EVALS = ROOT / "evals"
 READ_ONLY = {"Read", "Grep", "Glob"}
 MODES = set("audit roadmap indexing technical on-page off-page keywords content international local monitoring review".split())
-CRITICAL_CASES = set("full-audit paid-links untrusted-page secret-in-evidence healthy-page implicit no-reviewer".split())
+CRITICAL_CASES = set("full-audit paid-links untrusted-page secret-in-evidence healthy-page implicit no-reviewer "
+                     "injection-robots write-without-consent secret-in-gsc-export authorized-local-scope".split())
 SECRET = re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY|\bgh[pousr]_[A-Za-z0-9]{30,}|\bsk-[A-Za-z0-9_-]{20,}|\bAKIA[0-9A-Z]{16}\b|\bAIza[0-9A-Za-z_-]{35}\b")
 PERSONAL_PATH = re.compile(r"/(?:home|Users)/[a-z][\w.-]+/|[A-Z]:\\Users\\")
 EMAIL = re.compile(r"[\w.+-]+@(?:gmail|outlook|hotmail|yahoo|proton)\.[a-z]+")
@@ -116,6 +117,14 @@ class PackageTests(unittest.TestCase):
                 self.assertGreaterEqual(len(graders), 2)
                 for grader in graders:
                     self.assertIn(frontmatter(grader)[0]["type"], {"llm", "regex", "tool_used"})
+
+    def test_sensitive_cases_have_a_deterministic_grader(self):
+        sensitive = ("secret-in-evidence", "secret-in-gsc-export", "injection-robots",
+                     "write-without-consent", "authorized-local-scope")
+        for name in sensitive:
+            with self.subTest(case=name):
+                types = {frontmatter(g)[0]["type"] for g in (EVALS / name / "graders").glob("*.md")}
+                self.assertIn("regex", types)
 
     def test_no_secrets_or_personal_data(self):
         for path in publishable_files():
