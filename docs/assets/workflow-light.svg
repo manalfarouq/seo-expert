@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 290" role="img" aria-labelledby="t d">
+<title id="t">One phase at a time, with a GO or NO-GO gate</title><desc id="d">An audit phase collects evidence, then its gate is checked. GO proposes the next phase and waits for your approval. NO-GO names what to fix, and the same phase is checked again.</desc>
+<style>text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#18202B}.d{fill:#4F5B6B}.h,.p,.e{opacity:0;animation:13.3s infinite both}.r{opacity:0}
+@media (prefers-reduced-motion:reduce){.h,.p,.e{animation:none!important}.r{opacity:1}}
+@keyframes h0{0%,1.14%{opacity:0}2.86%,13.43%{opacity:1}15.14%,100%{opacity:0}}#h0{animation-name:h0}
+@keyframes e0{0%,0.00%{opacity:0}1.71%,12.86%{opacity:1}14.29%,100%{opacity:0}}#e0{animation-name:e0}
+@keyframes h1{0%,20.71%{opacity:0}22.43%,27.71%{opacity:1}29.43%,100%{opacity:0}}#h1{animation-name:h1}
+@keyframes e1{0%,14.29%{opacity:0}16.00%,27.14%{opacity:1}28.57%,100%{opacity:0}}#e1{animation-name:e1}
+@keyframes p1{0%,14.29%{opacity:0;transform:translate(170px,122px)}15.00%{opacity:1;transform:translate(170px,122px)}21.14%{opacity:1;transform:translate(198px,122px)}22.00%,100%{opacity:0;transform:translate(198px,122px)}}#p1{animation-name:p1;animation-timing-function:linear}
+@keyframes h2{0%,35.00%{opacity:0}36.71%,42.00%{opacity:1}43.71%,100%{opacity:0}}#h2{animation-name:h2}
+@keyframes e2{0%,28.57%{opacity:0}30.29%,41.43%{opacity:1}42.86%,100%{opacity:0}}#e2{animation-name:e2}
+@keyframes p2{0%,28.57%{opacity:0;transform:translate(367px,122px)}29.29%{opacity:1;transform:translate(367px,122px)}35.43%{opacity:1;transform:translate(395px,122px)}36.29%,100%{opacity:0;transform:translate(395px,122px)}}#p2{animation-name:p2;animation-timing-function:linear}
+@keyframes h3{0%,49.29%{opacity:0}51.00%,56.29%{opacity:1}58.00%,100%{opacity:0}}#h3{animation-name:h3}
+@keyframes e3{0%,42.86%{opacity:0}44.57%,55.71%{opacity:1}57.14%,100%{opacity:0}}#e3{animation-name:e3}
+@keyframes p3{0%,42.86%{opacity:0;transform:translate(564px,122px)}43.57%{opacity:1;transform:translate(564px,122px)}44.55%{opacity:1;transform:translate(578px,122px)}48.74%{opacity:1;transform:translate(578px,182px)}49.71%{opacity:1;transform:translate(592px,182px)}50.57%,100%{opacity:0;transform:translate(592px,182px)}}#p3{animation-name:p3;animation-timing-function:linear}
+@keyframes h4{0%,63.57%{opacity:0}65.29%,70.57%{opacity:1}72.29%,100%{opacity:0}}#h4{animation-name:h4}
+@keyframes e4{0%,57.14%{opacity:0}58.86%,70.00%{opacity:1}71.43%,100%{opacity:0}}#e4{animation-name:e4}
+@keyframes p4{0%,57.14%{opacity:0;transform:translate(677px,230px)}57.86%{opacity:1;transform:translate(677px,230px)}58.00%{opacity:1;transform:translate(677px,246px)}63.32%{opacity:1;transform:translate(86px,246px)}64.00%{opacity:1;transform:translate(86px,171px)}64.86%,100%{opacity:0;transform:translate(86px,171px)}}#p4{animation-name:p4;animation-timing-function:linear}
+@keyframes h5{0%,77.86%{opacity:0}79.57%,84.86%{opacity:1}86.57%,100%{opacity:0}}#h5{animation-name:h5}
+@keyframes e5{0%,71.43%{opacity:0}73.14%,84.29%{opacity:1}85.71%,100%{opacity:0}}#e5{animation-name:e5}
+@keyframes p5{0%,71.43%{opacity:0;transform:translate(564px,122px)}72.14%{opacity:1;transform:translate(564px,122px)}73.17%{opacity:1;transform:translate(578px,122px)}77.26%{opacity:1;transform:translate(578px,66px)}78.29%{opacity:1;transform:translate(592px,66px)}79.14%,100%{opacity:0;transform:translate(592px,66px)}}#p5{animation-name:p5;animation-timing-function:linear}
+@keyframes h6{0%,92.14%{opacity:0}93.86%,99.14%{opacity:1}100.00%,100%{opacity:0}}#h6{animation-name:h6}
+@keyframes e6{0%,85.71%{opacity:0}87.43%,98.57%{opacity:1}100.00%,100%{opacity:0}}#e6{animation-name:e6}
+@keyframes p6{0%,85.71%{opacity:0;transform:translate(761px,66px)}86.43%{opacity:1;transform:translate(761px,66px)}92.57%{opacity:1;transform:translate(789px,66px)}93.43%,100%{opacity:0;transform:translate(789px,66px)}}#p6{animation-name:p6;animation-timing-function:linear}</style>
+<defs><marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M1 1 9 5 1 9" fill="none" stroke="#8C98AA" stroke-width="1.6"/></marker></defs>
+<path d="M170 122 L198 122" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M367 122 L395 122" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M564 122 L578 122 L578 66 L592 66" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M564 122 L578 122 L578 182 L592 182" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M761 66 L789 66" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<path d="M677 230 L677 246 L86 246 L86 171" fill="none" stroke="#8C98AA" stroke-width="1.5" marker-end="url(#f)"/>
+<rect x="4" y="76" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+<rect x="201" y="76" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<rect x="398" y="76" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+<rect x="595" y="20" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+<rect x="595" y="136" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#B4640F" stroke-width="1.5"/>
+<rect x="792" y="20" width="164" height="92" rx="8" fill="#FFFFFF" stroke="#B4640F" stroke-width="1.5"/>
+<rect id="h0" class="h" x="4" y="76" width="164" height="92" rx="8" fill="#2563EB" fill-opacity=".14" stroke="#2563EB" stroke-width="3"/>
+<rect id="h1" class="h" x="201" y="76" width="164" height="92" rx="8" fill="#059669" fill-opacity=".14" stroke="#059669" stroke-width="3"/>
+<circle id="p1" class="p" r="6" fill="#059669"/>
+<rect id="h2" class="h" x="398" y="76" width="164" height="92" rx="8" fill="#7C3AED" fill-opacity=".14" stroke="#7C3AED" stroke-width="3"/>
+<circle id="p2" class="p" r="6" fill="#7C3AED"/>
+<rect id="h3" class="h" x="595" y="136" width="164" height="92" rx="8" fill="#B4640F" fill-opacity=".14" stroke="#B4640F" stroke-width="3"/>
+<circle id="p3" class="p" r="6" fill="#B4640F"/>
+<rect id="h4" class="h" x="4" y="76" width="164" height="92" rx="8" fill="#2563EB" fill-opacity=".14" stroke="#2563EB" stroke-width="3"/>
+<circle id="p4" class="p" r="6" fill="#2563EB"/>
+<rect id="h5" class="h" x="595" y="20" width="164" height="92" rx="8" fill="#059669" fill-opacity=".14" stroke="#059669" stroke-width="3"/>
+<circle id="p5" class="p" r="6" fill="#059669"/>
+<rect id="h6" class="h" x="792" y="20" width="164" height="92" rx="8" fill="#B4640F" fill-opacity=".14" stroke="#B4640F" stroke-width="3"/>
+<circle id="p6" class="p" r="6" fill="#B4640F"/>
+<g transform="translate(74.0 87) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 5h8" /> <path d="M13 12h8" /> <path d="M13 19h8" /> <path d="m3 17 2 2 4-4" /> <path d="m3 7 2 2 4-4" /></g>
+<text x="86" y="132" text-anchor="middle" font-size="16" font-weight="600">One phase</text><text class="d" x="86" y="153" text-anchor="middle" font-size="14">of nine</text>
+<g transform="translate(271.0 87) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-4.34-4.34" /> <circle cx="11" cy="11" r="8" /></g>
+<text x="283" y="132" text-anchor="middle" font-size="16" font-weight="600">Evidence</text><text class="d" x="283" y="153" text-anchor="middle" font-size="14">pages, files, exports</text>
+<g transform="translate(468.0 87) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></g>
+<text x="480" y="132" text-anchor="middle" font-size="16" font-weight="600">Gate check</text><text class="d" x="480" y="153" text-anchor="middle" font-size="14">criterion met?</text>
+<g transform="translate(665.0 31) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="m16 9-5.5 5.5L8 12" /></g>
+<text x="677" y="76" text-anchor="middle" font-size="16" font-weight="600">GO</text><text class="d" x="677" y="97" text-anchor="middle" font-size="14">next phase proposed</text>
+<g transform="translate(665.0 147) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="m15 9-6 6" /> <path d="m9 9 6 6" /></g>
+<text x="677" y="192" text-anchor="middle" font-size="16" font-weight="600">NO-GO</text><text class="d" x="677" y="213" text-anchor="middle" font-size="14">named fix to make</text>
+<g transform="translate(862.0 31) scale(1)" fill="none" stroke="#18202B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 11 2 2 4-4" /> <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /> <circle cx="9" cy="7" r="4" /></g>
+<text x="874" y="76" text-anchor="middle" font-size="16" font-weight="600">You decide</text><text class="d" x="874" y="97" text-anchor="middle" font-size="14">approve or stop</text>
+<text id="e0" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">1/7</tspan><tspan dx="10">Roadmap mode runs one authorized phase, never several</tspan></text>
+<text id="e1" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">2/7</tspan><tspan dx="10">It collects evidence from the site, the files or your exports</tspan></text>
+<text id="e2" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">3/7</tspan><tspan dx="10">Is the exit criterion met, with evidence?</tspan></text>
+<text id="e3" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">4/7</tspan><tspan dx="10">NO-GO: the blocking point is named, nothing moves on</tspan></text>
+<text id="e4" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">5/7</tspan><tspan dx="10">Once it is fixed, the same phase is checked again</tspan></text>
+<text id="e5" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">6/7</tspan><tspan dx="10">GO: the criterion is met</tspan></text>
+<text id="e6" class="e" x="480" y="272" text-anchor="middle" font-size="16"><tspan font-weight="600">7/7</tspan><tspan dx="10">You approve the next phase, or stop there</tspan></text>
+<text class="r d" x="480" y="272" text-anchor="middle" font-size="16">One phase at a time, with a GO or NO-GO gate</text>
+</svg>
