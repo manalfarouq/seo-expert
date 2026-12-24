@@ -48,6 +48,13 @@ Modes: `audit`, `roadmap`, `indexing`, `technical`, `on-page`, `off-page`, `keyw
 
 ## Architecture
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture/workflow-dark.svg">
+  <img src="docs/architecture/workflow-light.svg" alt="You run an explicit command. SKILL.md sets the scope and reads only the topic guides it needs. Evidence from the site and files is checked, then written in a report that follows a template.">
+</picture>
+
+[All views](docs/architecture/README.md): workflow and validation gates of the roadmap mode.
+
 | Path | Role |
 | --- | --- |
 | [`skills/seo-expert/SKILL.md`](skills/seo-expert/SKILL.md) | Entry point: scope, routing, evidence rules, safety. |
