@@ -1,10 +1,36 @@
 # SEO Expert for Claude Code
 
-Read-only SEO audits, run on explicit command. Each finding ties a URL or file to dated evidence, a likely impact and an acceptance test. Missing data is reported as unverified instead of estimated. Reports are written in French.
+[![Checks](https://github.com/manalfarouq/seo-expert/actions/workflows/validate.yml/badge.svg)](https://github.com/manalfarouq/seo-expert/actions/workflows/validate.yml)
+[![MIT licence](https://img.shields.io/badge/licence-MIT-4F5B6B)](LICENSE)
 
-The guides cover Google Search, including JavaScript rendering, structured data, AI features, e-commerce and Discover.
+**SEO audits often mix facts, guesses and promises. This skill ties every finding to dated evidence, and says what it could not check.**
 
-## Install
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/workflow-dark.svg">
+  <img src="docs/assets/workflow-light.svg" alt="Animation: one audit phase collects evidence, then its gate is checked. NO-GO names what to fix and the phase is checked again. GO proposes the next phase and waits for your approval.">
+</picture>
+
+## Overview
+
+- **Read-only by default**, and only on explicit command.
+- **Evidence for every finding**: a URL or a file, a date, a likely impact and an acceptance test.
+- **No invented numbers**: missing data is reported as unverified (`NON VÉRIFIÉ`).
+- **Google Search**, including JavaScript rendering, structured data, AI features, e-commerce and Discover.
+
+Reports are written in French.
+
+## Demo
+
+From a [real report](docs/example-report.md) on a two-page portfolio:
+
+| Check | Status | Evidence | Priority |
+|---|---|---|---|
+| Unknown page | PASS | `/page-inexistante` returns 404 | |
+| Language versions | PASS | `hreflang` links back and forth between `/` and `/en/` | |
+| Language of the sharing image text | FAIL | `/en/` serves `og:image:alt` in French | P3 |
+| Indexing by Google | NON VÉRIFIÉ | No Search Console export was given | |
+
+## Quick start
 
 ### As a plugin (recommended)
 
@@ -68,6 +94,17 @@ Modes: `audit`, `roadmap`, `indexing`, `technical`, `on-page`, `off-page`, `keyw
 
 The skill ships without subagents and discloses when no independent review took place. To use your own specialists, follow the [delegation protocol](skills/seo-expert/references/subagent-workflow.md).
 
+## Results
+
+Behavioural cases, each run with and without the plugin:
+
+| | Graded runs passed |
+|---|---|
+| With the plugin | 37 of 38 |
+| Without | 24 of 36 |
+
+The run hit an account limit, so 58 of 132 runs were not graded, and the roadmap mode was added later. [Release audit](docs/audit.md) (in French) · [How to reproduce](docs/evaluation.md)
+
 ## Limits
 
 - It cannot supply Search Console access, backlink data or field performance measurements.
@@ -75,8 +112,6 @@ The skill ships without subagents and discloses when no independent review took 
 - Read-only behaviour is an instruction to the model, not a sandbox. Your Claude Code permissions decide what can run. See [SECURITY](SECURITY.md).
 - Guidance reflects sources checked on 3 and 4 December 2026. Search documentation changes often.
 - Delegation and long audits consume noticeably more tokens than a direct question.
-
-Measured behaviour, including failures and what was not tested, is in the [release audit](docs/audit.md), written in French. How to reproduce it: [evaluation guide](docs/evaluation.md).
 
 ## Sources and attribution
 
