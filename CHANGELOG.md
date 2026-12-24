@@ -3,6 +3,8 @@
 ## Unreleased
 
 - Architecture diagrams: workflow and validation gates of the roadmap mode.
+- Shorter introduction in the README, with an animated diagram and a real example report.
+- Issue and pull request templates, monthly update of GitHub actions.
 
 ## 0.1.0 (2026-12-04)
 
