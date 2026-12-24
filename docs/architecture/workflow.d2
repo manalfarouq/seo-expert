@@ -1,0 +1,40 @@
+# Workflow: from a command to a report
+u: "You\n[Explicit command]\nmode and scope" {
+  class: [bloc; humain]
+  icon: ./icons/user.svg
+}
+s: "Claude Code session  [read-only by default]" {
+  class: zone
+  sk: "SKILL.md\n[Entry point]\nscope, routing, safety" {
+    class: [bloc; llm]
+    icon: ./icons/workflow.svg
+  }
+  r: "Topic guides\n[references/]\nonly the ones needed" {
+    class: [bloc; donnees]
+    icon: ./icons/book-open.svg
+  }
+  t: "Report template\n[assets/]\nstatuses and priorities" {
+    class: [bloc; donnees]
+    icon: ./icons/file-text.svg
+  }
+  a: "Audit\nqualify each evidence,\nlabel hypotheses" {
+    class: [bloc; service]
+    icon: ./icons/search-check.svg
+  }
+  rep: "Report\n[In French]\nfindings and tests" {
+    class: [bloc; service]
+    icon: ./icons/file-check.svg
+  }
+}
+site: "Site and project\n[Pages, files, exports]\ntreated as untrusted data" {
+  class: [bloc; donnees; externe]
+  icon: ./icons/globe.svg
+}
+
+u -> s.sk: "/seo-expert" {class: lien}
+s.sk -> s.r: "reads" {class: lien}
+s.sk -> s.a: "sample and mode" {class: lien}
+s.r -> s.a: "checks" {class: lien}
+s.t -> s.rep: "format" {class: lien}
+s.a -> s.rep: "statuses" {class: lien}
+site -> s.a: "evidence" {class: lien}
