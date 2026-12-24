@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Architecture diagrams: workflow and validation gates of the roadmap mode.
+
 ## 0.1.0 (2026-12-04)
 
 - `seo-expert` skill with twelve modes, topic references and a report template, in French.

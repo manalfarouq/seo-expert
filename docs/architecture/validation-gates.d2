@@ -1,0 +1,31 @@
+# Validation gates of the roadmap mode
+p: "One phase\nrequested, or the first\nnot yet passed" {
+  class: [bloc; service]
+  icon: ./icons/milestone.svg
+}
+e: "Gate check\nis the criterion met,\nwith evidence?" {
+  class: [bloc; service]
+  icon: ./icons/search-check.svg
+}
+go: "GO\npropose the next\nphase, then stop" {
+  class: [bloc; donnees]
+  icon: ./icons/check.svg
+}
+no: "NO-GO\nname the check\nto resume, then stop" {
+  class: [bloc; humain]
+  icon: ./icons/octagon-x.svg
+}
+nv: "NON VÉRIFIÉ\nevidence missing:\nreported as a limit" {
+  class: [bloc; llm]
+  icon: ./icons/circle-question-mark.svg
+}
+d: "Your approval\nfor a phase, a change\nor a deployment" {
+  class: [bloc; humain]
+  icon: ./icons/shield-check.svg
+}
+
+p -> e: "result" {class: lien}
+e -> go: "met" {class: lien}
+e -> no: "P0 or regression" {class: lien}
+e -> nv: "no evidence" {class: lien}
+go -> d: "asks" {class: validation}
